@@ -22,7 +22,7 @@ export default function Header() {
   return (
     <header className="bg-primary text-white sticky top-0 z-50 shadow-lg">
       {/* Top bar */}
-      <div className="bg-primary-dark text-white/70 text-xs py-1.5">
+      <div className="bg-primary-dark text-white text-xs py-1.5">
         <div className="max-w-7xl mx-auto px-4 flex justify-between items-center">
           <span>Il portale di Pavia e provincia</span>
         </div>
@@ -74,13 +74,13 @@ export default function Header() {
                 <Menu size={22} />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="bg-primary-dark border-l border-white/10 w-3/4 sm:max-w-sm p-0">
+            <SheetContent side="right" className="bg-primary border-l border-white/10 w-3/4 sm:max-w-sm p-0">
               <div className="px-4 py-4 space-y-1 mt-12">
                 {navItems.map(item => (
                   <Link
                     key={item.path}
                     to={item.path}
-                    className="block px-4 py-3 text-white/90 hover:bg-white/10 rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                    className="block px-4 py-3 text-white hover:bg-white/10 rounded-md font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                   >
                     {item.label}
                   </Link>
